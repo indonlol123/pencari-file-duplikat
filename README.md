@@ -50,3 +50,7 @@ Dengan `--hapus`, program meminta konfirmasi (ketik `ya`) lalu menghapus salinan
 ## Lisensi
 
 MIT — bebas dipakai dan diubah, lihat file `LICENSE`.
+
+## Versi Android
+
+File Duplikat juga tersedia sebagai aplikasi Android. Unduh APK dari [GitHub Releases](https://github.com/indonlol123/pencari-file-duplikat/releases/latest), lalu pasang berkas `pencari-file-duplikat-v1.0.0.apk`. Kode sumber Android dan cara build ulang ada di folder [`android/`](android/).
